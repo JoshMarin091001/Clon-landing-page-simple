@@ -1,0 +1,62 @@
+#myHeader {
+    background-color:blanchedalmond;
+  color: black;
+  padding: 40px;
+  text-align: center;
+  font-family:italic;
+}
+
+#myParrafe1 {
+     background-color:blanchedalmond;
+  color: black;
+  padding: 40px;
+  text-align: center;
+  font-family:italic;
+  font-weight: bolder;
+}
+
+#myParrafe2 {
+    background-color:blanchedalmond;
+  color: black;
+  padding: 40px;
+  text-align: center;
+  font-family:italic;
+  font-weight: bolder;
+}
+
+#myParrafe3 {
+    background-color:blanchedalmond;
+  color: black;
+  padding: 40px;
+  text-align: center;
+  font-family:italic;
+  font-weight: bolder;
+}
+
+#myParrafe4 {
+   background-color:blanchedalmond;
+  color: black;
+  padding: 40px;
+  text-align: center;
+  font-family:italic;
+  font-weight: bolder; 
+}
+
+#myParrafe5 {
+    background-color:blanchedalmond;
+  color: black;
+  padding: 40px;
+  text-align: center;
+  font-family:italic;
+  font-weight: bolder;
+}
+
+img {
+  display: block;
+  margin: auto;
+  width: 50%;
+}
+
+img {
+  clip-path: circle(50%);
+}
